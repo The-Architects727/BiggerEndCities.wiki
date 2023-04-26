@@ -1,4 +1,5 @@
-Welcome to the Bigger Better End Cities wiki\n\n
+Welcome to the Bigger Better End Cities wiki
+***
 
 Config
 Maximum Depth

@@ -1,7 +1,7 @@
 Welcome to the Bigger Better End Cities wiki
 ***
 
-Config
+Config> >
 Maximum Depth
 Maximum Ships
 Maximum Middle Towers

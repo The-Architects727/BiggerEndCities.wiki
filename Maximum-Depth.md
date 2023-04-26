@@ -1,4 +1,4 @@
-## Maximum Depth ##
+
 <p>
     This defines the max number of bridges out from the center that will generate.
 </p>
